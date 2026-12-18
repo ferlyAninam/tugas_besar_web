@@ -82,20 +82,18 @@ Cara Menjalankan Aplikasi
 
 5. Buka file ".env", lalu atur konfigurasi database:
    
-   database.default.hostname = localhost
+database.default.hostname = localhost
 database.default.database = db_keluarga
 database.default.username = root
 database.default.password =
 database.default.DBDriver = MySQLi
 
-6. Buat database bernama "db_keluarga" melalui phpMyAdmin.
+6. Import file database "db_keluarga.sql" melalui phpMyAdmin.
 
-7. Import file database ".sql" melalui phpMyAdmin.
-
-8. Jalankan aplikasi menggunakan perintah:
+7. Jalankan aplikasi menggunakan perintah:
    
    php spark serve
 
-9. Buka aplikasi melalui browser pada alamat:
+8. Buka aplikasi melalui browser pada alamat:
    
    http://localhost:8080
