@@ -1,5 +1,35 @@
 # CodeIgniter 4 Application Starter
 
+Cara Menjalankan Aplikasi
+
+1. Download atau clone repository project.
+
+2. Buka folder project melalui terminal.
+
+3. Install dependency menggunakan Composer:
+   
+   composer install
+
+4. Salin file "env" menjadi ".env".
+
+5. Buka file ".env", lalu atur konfigurasi database:
+   
+database.default.hostname = localhost
+database.default.database = db_keluarga
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+
+6. Import file database "db_keluarga.sql" melalui phpMyAdmin.
+
+7. Jalankan aplikasi menggunakan perintah:
+   
+   php spark serve
+
+8. Buka aplikasi melalui browser pada alamat:
+   
+   http://localhost:8080
+   
 ## What is CodeIgniter?
 
 CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
@@ -67,33 +97,3 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 - json (enabled by default - don't turn it off)
 - [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
 - [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
-
-Cara Menjalankan Aplikasi
-
-1. Download atau clone repository project.
-
-2. Buka folder project melalui terminal.
-
-3. Install dependency menggunakan Composer:
-   
-   composer install
-
-4. Salin file "env" menjadi ".env".
-
-5. Buka file ".env", lalu atur konfigurasi database:
-   
-database.default.hostname = localhost
-database.default.database = db_keluarga
-database.default.username = root
-database.default.password =
-database.default.DBDriver = MySQLi
-
-6. Import file database "db_keluarga.sql" melalui phpMyAdmin.
-
-7. Jalankan aplikasi menggunakan perintah:
-   
-   php spark serve
-
-8. Buka aplikasi melalui browser pada alamat:
-   
-   http://localhost:8080
