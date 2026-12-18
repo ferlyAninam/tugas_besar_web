@@ -67,3 +67,35 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 - json (enabled by default - don't turn it off)
 - [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
 - [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+
+Cara Menjalankan Aplikasi
+
+1. Download atau clone repository project.
+
+2. Buka folder project melalui terminal.
+
+3. Install dependency menggunakan Composer:
+   
+   composer install
+
+4. Salin file "env" menjadi ".env".
+
+5. Buka file ".env", lalu atur konfigurasi database:
+   
+   database.default.hostname = localhost
+database.default.database = db_keluarga
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+
+6. Buat database bernama "db_keluarga" melalui phpMyAdmin.
+
+7. Import file database ".sql" melalui phpMyAdmin.
+
+8. Jalankan aplikasi menggunakan perintah:
+   
+   php spark serve
+
+9. Buka aplikasi melalui browser pada alamat:
+   
+   http://localhost:8080
